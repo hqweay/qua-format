@@ -1,0 +1,16 @@
+{
+  "api": 1,
+  "id": "qua-format",
+  "name": {
+    "zh": "一键排版",
+    "en": "Format text"
+  },
+  "version": "1.0.0",
+  "description": {
+    "zh": "按中文排版规范重排当前页或选中块的文字：标点、空格、全半角，保留加粗、颜色、链接与引用",
+    "en": "Reformat Chinese typography in the current page or selected blocks: punctuation, spacing and full/half-width characters, keeping marks, links and references"
+  },
+  "author": "Qua",
+  "icon": "lucide:wand-sparkles",
+  "permissions": ["read", "write"]
+}
